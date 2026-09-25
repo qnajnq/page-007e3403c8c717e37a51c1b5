@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.anpeizhinengkeji.cn/sitemap.xml
